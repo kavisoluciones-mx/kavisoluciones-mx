@@ -10,6 +10,4 @@
   <img src="./soluciones.png" width="1200" alt="Tu cliente y tu equipo. El cliente consulta tus servicios y el equipo recibe una solicitud de cotización. El cliente elige productos y hace un pedido, y el equipo ve qué preparar y para cuándo. El cliente reserva un horario disponible y el equipo consulta la cita en su agenda.">
 </picture>
 
-### [Platícanos de tu proyecto](mailto:kavi.soluciones@gmail.com?subject=Proyecto%20web%20para%20mi%20negocio)
-
-[kavi.soluciones@gmail.com](mailto:kavi.soluciones@gmail.com)
+### [Platícanos de tu proyecto](mailto:kavi.soluciones@gmail.com?subject=Proyecto%20web%20para%20mi%20negocio) | [kavi.soluciones@gmail.com](mailto:kavi.soluciones@gmail.com)
